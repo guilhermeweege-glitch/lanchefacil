@@ -23,4 +23,13 @@ class ProdutoTest {
             new Produto("Tamagochi", BigDecimal.valueOf(-10), true);
         });
     }
+
+    @Test
+    void produtoIndisponivel() {
+        Produto produto = new Produto("Tamagochi", BigDecimal.valueOf(10), false);
+        Pedido pedido = new Pedido();
+        assertThrows(IllegalArgumentException.class, () -> {
+            pedido.adicionarItem(produto, 2);
+        });
+    }
 }

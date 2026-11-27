@@ -6,7 +6,7 @@ import br.com.lanchefacil.model.Pedido;
 import java.util.Objects;
 
 public final class ValidadorPedido {
-    private ValidadorPedido() {
+    ValidadorPedido() {
     }
 
     public static void validar(Pedido pedido) {

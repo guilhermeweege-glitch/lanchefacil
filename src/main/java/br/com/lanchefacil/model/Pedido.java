@@ -12,7 +12,7 @@ public class Pedido {
     private final List<ItemPedido> itens = new ArrayList<>();
     private StatusPedido status = StatusPedido.ABERTO;
 
-    public void adicionarItem(Produto produto, int quantidade) {
+    public void adicionarItem( Produto produto, int quantidade) {
         Objects.requireNonNull(produto, "O produto e obrigatorio.");
         if (!produto.isDisponivel()) {
             throw new IllegalArgumentException("Nao e possivel adicionar um produto indisponivel.");
@@ -87,4 +87,8 @@ public class Pedido {
 
         status = novoStatus;
     }
-}
+
+    {
+
+    }
+    }
