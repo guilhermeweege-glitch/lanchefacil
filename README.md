@@ -87,4 +87,4 @@ src/
 
 As classes de producao ja estao implementadas. O objetivo dos alunos e criar testes automatizados em `src/test/java`, sem alterar as classes de producao.
 
-Sugestao: organizar os testes em classes como `ProdutoTest`, `ItemPedidoTest`, `PedidoTest`, `CalculadoraDescontoTest` e `ValidadorPedidoTest`.
+Sugestao: organizar os testes em classes como `ProdutoTest`, `ItemPedidoTest`, `PedidoTest`, `CalculatorDescontoTest` e `ValidadorPedidoTest`.
